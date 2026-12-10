@@ -79,7 +79,7 @@
 
 ---
 
-## 🚀 Featured Projects · Proyectos Destacados
+<!-- ## 🚀 Featured Projects · Proyectos Destacados -->
 
 <!--
   Personaliza esta tabla con los nombres, descripciones y enlaces reales de tus repositorios.
@@ -88,14 +88,14 @@
     <img src="https://github-stats-extended.vercel.app/api/pin/?username=Joyner77&repo=NOMBRE-DEL-REPO&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" />
   </a>
 -->
-
+<!--
 | Project · Proyecto             | Description · Descripción                                                                                                                                             | Stack                            |                           Link                            |
 | :----------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------- | :-------------------------------------------------------: |
 | **Proyecto 1** _(por definir)_ | Aplicación web Full-Stack con autenticación, API REST y panel de gestión.<br><sub>_Full-Stack web app with authentication, REST API, and management dashboard._</sub> | `React` `Node.js` `MySQL`        | [Ver repos](https://github.com/Joyner77?tab=repositories) |
 | **Proyecto 2** _(por definir)_ | Sistema backend modular optimizado para alto rendimiento y escalabilidad.<br><sub>_Modular backend system built for performance and scalability._</sub>               | `PHP` `Laravel` `PostgreSQL`     | [Ver repos](https://github.com/Joyner77?tab=repositories) |
 | **Proyecto 3** _(por definir)_ | Interfaz responsiva y moderna conectada a servicios en tiempo real.<br><sub>_Responsive modern UI connected to real-time services._</sub>                             | `TypeScript` `Tailwind` `Docker` | [Ver repos](https://github.com/Joyner77?tab=repositories) |
 
----
+--- -->
 
 ## 📊 GitHub Analytics · Estadísticas de GitHub
 
