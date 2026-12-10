@@ -19,11 +19,6 @@
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Joyner77&bg_color=212121&color=ffffff&line=404db0&point=ffcd42&area=true&hide_border=true" alt="Joyner77 Activity Graph" />
 </p>
 
-<!-- Contribution Calendar -->
-<p>
-  <img src="https://www.dailygreen.xyz/Joyner77" alt="Joyner77 GitHub Contributions" />
-</p>
-
 </div>
 
 ---
