@@ -15,15 +15,15 @@
 </p>
 
 <!-- Activity Graph -->
-<p>
+<!-- <p>
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Joyner77&bg_color=212121&color=ffffff&line=404db0&point=ffcd42&area=true&hide_border=true" alt="Joyner77 Activity Graph" />
-</p>
+</p> -->
 
 </div>
 
 ---
 
-## 👋 About Me · Sobre mí
+## About Me · Sobre mí
 
 <a href="https://github.com/Joyner77">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&background=00000000&vCenter=true&width=640&height=38&lines=Full-Stack+Developer+%7C+Desarrollador+Full-Stack;Web+%26+Mobile+Apps+%2B+REST+APIs;Clean+Code+%2B+Scalable+Architecture" alt="Typing SVG" />
@@ -35,7 +35,7 @@
 
 ---
 
-## 🛠️ Tech Stack · Stack Tecnológico
+## Tech Stack · Stack Tecnológico
 
 <div align="center">
 
@@ -97,14 +97,14 @@
 
 --- -->
 
-## 📊 GitHub Analytics · Estadísticas de GitHub
+## GitHub Analytics · Estadísticas de GitHub
 
 <div align="center">
 
-<p>
+<!-- <p>
   <img height="175" src="https://github-stats-extended.vercel.app/api?username=Joyner77&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" alt="Joyner77 GitHub Stats" />
   <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Joyner77&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages" />
-</p>
+</p> -->
 
 <p>
   <img src="https://streak-stats.demolab.com?user=Joyner77&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideNums=E2E8F0&currStreakNum=F8FAFC&dates=94A3B8" alt="GitHub Streak" />
@@ -114,7 +114,7 @@
 
 ---
 
-## 📫 Connect With Me · Contacto
+## Connect With Me · Contacto
 
 <div align="center">
 
